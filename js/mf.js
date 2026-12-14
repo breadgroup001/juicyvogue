@@ -41,7 +41,7 @@ body.addEventListener("click", e => {
 // ==========================================
 //         AIRTABLE & PAYSTACK CONFIG
 // ==========================================
-const AIRTABLE_TOKEN = 'pat97K4sOmBaxTltT.aa097395c3c8185b08b1a676ae38dcf609ed2d6f3eac071105aedf451b2434b8';
+const AIRTABLE_TOKEN = 'patMbsQGjJAWTemaf.90ed0d368959b0dda7e368f777bd2adf6f350d6bbe2580d00f008fd8210468d2';
 const BASE_ID = 'appaZEi2LhzSSYLbt';
 const PRODUCTS_TABLE = 'Shop';
 const ORDERS_TABLE = 'Orders';
